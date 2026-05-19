@@ -1,0 +1,34 @@
+{
+    "files.exclude": {
+        "**/node_modules": true,
+        "**/__pycache__": true,
+        "**/*.log": true,
+        "**/*.tmp": true,
+        "**/*.temp": true,
+        "**/*.cache": true,
+        "**/*.bak": true,
+        "**/*.old": true,
+        "**/storage/collections/**/*.log": true,
+        "**/.qdrant-initialized": true,
+        "**/flutter/bin/cache": true,
+        "**/flutter/.pub-cache": true,
+        "**/flutter/.dart_tool": true
+    },
+    "search.exclude": {
+        "**/node_modules": true,
+        "**/__pycache__": true,
+        "**/*.log": true,
+        "**/storage/collections/**/*.log": true,
+        "**/flutter/bin/cache": true,
+        "**/flutter/.pub-cache": true,
+        "**/flutter/.dart_tool": true
+    },
+    "files.watcherExclude": {
+        "**/node_modules/**": true,
+        "**/__pycache__/**": true,
+        "**/storage/collections/**": true,
+        "**/flutter/bin/cache/**": true,
+        "**/flutter/.pub-cache/**": true,
+        "**/flutter/.dart_tool/**": true
+    }
+}
